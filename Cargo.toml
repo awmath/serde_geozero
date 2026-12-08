@@ -10,7 +10,7 @@ readme = "README.md"
 
 [dependencies]
 anyhow = "1.0.102"
-geo = { version = "0.33.1", features = ["serde"] }
+geo = { version = "0.34.0", features = ["serde"] }
 geozero = { version = "0.15.1", default-features = false, features = [
   "with-geo",
 ] }
@@ -20,8 +20,8 @@ serde_json = "1.0.149"
 thiserror = "2.0.18"
 
 [dev-dependencies]
-approx = "0.5.1"
-flatgeobuf = "6.0.1"
+approx = "0.7.0"
+flatgeobuf = "7.0.0"
 geozero = { version = "0.15.1", features = ["with-geojson"] }
 
 [lints.clippy]
